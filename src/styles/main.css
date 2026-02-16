@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-gray-100 text-gray-800 transition-colors duration-200;
+  }
+
+  .dark body {
+    @apply bg-gray-900 text-gray-100;
+  }
+}
+
+@layer components {
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  .dark ::-webkit-scrollbar-track {
+    @apply bg-gray-800;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    @apply bg-gray-600;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400;
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500;
+  }
+
+  /* Button styles */
+  .btn {
+    @apply px-4 py-2 rounded-xl font-medium transition-all duration-200;
+    @apply hover:shadow-soft-hover hover:-translate-y-px;
+    @apply active:translate-y-0 active:shadow-soft;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-white hover:bg-accent-hover;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-700 hover:bg-gray-300;
+  }
+
+  .dark .btn-secondary {
+    @apply bg-gray-700 text-gray-200 hover:bg-gray-600;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-gray-600 hover:bg-gray-200;
+  }
+
+  .dark .btn-ghost {
+    @apply text-gray-300 hover:bg-gray-700;
+  }
+
+  /* Input styles */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border-2 border-gray-200;
+    @apply focus:border-accent focus:outline-none transition-colors duration-200;
+    @apply bg-white;
+  }
+
+  .dark .input-field {
+    @apply border-gray-700 bg-gray-800 text-gray-100;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white rounded-2xl shadow-soft p-6;
+  }
+
+  .dark .card {
+    @apply bg-gray-800;
+  }
+
+  /* Animation keyframes */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease;
+  }
+
+  /* Diff line styles */
+  .diff-line {
+    @apply px-4 py-2 font-mono text-sm border-l-4;
+  }
+
+  .diff-line-added {
+    @apply bg-green-50 border-green-500;
+  }
+
+  .dark .diff-line-added {
+    @apply bg-green-900/20 border-green-600;
+  }
+
+  .diff-line-removed {
+    @apply bg-red-50 border-red-500;
+  }
+
+  .dark .diff-line-removed {
+    @apply bg-red-900/20 border-red-600;
+  }
+
+  .diff-line-modified {
+    @apply bg-yellow-50 border-yellow-500;
+  }
+
+  .dark .diff-line-modified {
+    @apply bg-yellow-900/20 border-yellow-600;
+  }
+
+  .diff-line-unchanged {
+    @apply border-transparent;
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "json-diff-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A minimalist JSON diff comparison tool with bilingual support",
+  "author": "beigang-123",
+  "license": "MIT",
+  "homepage": "https://github.com/beigang-123/json-diff#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beigang-123/json-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/beigang-123/json-diff/issues"
+  },
+  "keywords": [
+    "json",
+    "diff",
+    "comparison",
+    "vue",
+    "typescript",
+    "pwa"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "jsondiffpatch": "^0.6.0",
+    "monaco-editor": "^0.45.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vue/tsconfig": "^0.5.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "vite-plugin-pwa": "^0.17.0",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "vue-tsc": "^1.8.0"
+  }
+}
